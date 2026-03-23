@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width", initial-scale="1.0">
+        <title>
+            Number Guessing Game
+        </title>
+        <style>
+            body {
+                background-color: black;
+            }
+            .container {
+                width: 400px;
+                margin: 150px auto;
+                text-align: center;
+                padding: 20px;
+                border: 1px solid white;
+                border-radius: 8px;
+                box-shadow: 2px 2px 2px 2px white;
+            }
+
+            p {
+                font-family: Georgia, 'Times New Roman', Times, serif;
+                font-weight: bold;
+                font-size: 16px;
+                text-align: center;
+                color: white;
+            }
+
+            button {
+                margin-top: 15px;
+                padding: 10px 20px;
+                font-size: 16px;
+                background-color: white;
+                color: black;
+                border:none;
+                border-radius: 12px;
+                cursor: pointer;
+                text-align: center;
+                box-shadow: 0 4px 8px 0 grey;
+                font-family: Georgia, 'Times New Roman', Times, serif;
+            }
+
+            h1 {
+                color: white;
+                font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            }
+        </style>
+        <body>
+            <div class="container">
+                <h1>Guess the Number</h1>
+                <p>Click the button to start the Guessing Game. You have 3 attempts to guess the 
+                    number correctly.
+                </p>
+                <button onclick="startGame()">START</button>
+            </div>
+            <script src="script.js"></script>
+        </body>
+    </head>
+</html>
